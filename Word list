@@ -1,14 +1,34 @@
 📖 BATTLE WITH IDEAS - THE COMPLETE WORD LIST (FREE)
-(The dev charges 799 Robux for a Word Book that doesn't even include all of these. I have nothing against the developers — I just think the community deserves to know what works.)
+The developer charges 799 Robux for a Word Book that doesn't even include all of these. I have nothing against the developers — I just think the community deserves to know what actually works.
 
-⚔️ CORE ATTACKS (GameConfig)
+====================================
+⚔️ CORE ATTACKS (from GameConfig)
+====================================
 nuke, tornado, meteor, tsunami, lava, volcano, lightning, earthquake, bomb, boulder, zombie, shark, dinosaur, dragon, alien, robot, giant spider, bees, kraken, ufo, train, monster truck, tank, airplane, piano, anvil, bowling ball, cannon, tnt, black hole, supernova, apocalypse, avalanche, landslide, sinkhole, shockwave, solar flare, demon, t rex, giant, golem, sandworm, whale, titanic, rollercoaster, ferris wheel, wrecking ball, missile
 
-🛡️ CORE DEFENSES
+====================================
+🛡️ CORE DEFENSES (from GameConfig)
+====================================
 wall, tower, bunker, ladder, bridge, platform, house, igloo, umbrella, trampoline, shield, wings, jetpack, armor, heal, speed, super jump, boat, balloon, parachute, bubble, god mode, heaven, mirror, second life, ghost, knight guard, ninja, power up, freeze, teleport, rocket, med kit, speed boots, magic carpet, gravity coil
 
-🦸 HIDDEN ANIME & SUPERHERO WORDS (NOT in the GameConfig)
+====================================
+🐾 TAME WORDS (Animals, Food, Objects)
+====================================
+alarm clock, ants, banana peel, basketball, bats, beaver, boomerang, bumper car, cactus, cake, cat, chameleon, chicken, crab, cuckoo clock, dice, donut, fan, fog, frog, goose, gumball machine, hot air balloon, hot dog, ice cream, ice cream truck, jack in the box, jellyfish, jump rope, llama, mole, monkey, mouse, music box, noob, ostrich, owl, pelican, penguin, pig, pizza, pool, popcorn, porcupine, pufferfish, puppet, rabbit, raccoon, rainbow, rubber duck, seal, six seven, skunk, slime, slinky, sloth, snow globe, snowman, soccer ball, spinning top, sprinkler, tacos, teapot, teeth, toaster, toilet, turkey, turtle, typewriter, vending machine, walrus, watermelon, yoyo, hypergamy
 
+====================================
+🌪️ WEATHER, SEA, SPACE, VEHICLES
+====================================
+acid rain, blizzard, hail, lightning, rainbow, snowball, snowman, tornado, anglerfish, barracuda, beluga, dolphin, humpback, narwhal, octopus, piranha, sea serpent, sharknado, shrimp, swordfish, whale shark, alien, black hole, meteor, solar flare, supernova, ufo, airplane, boat, ferris wheel, monster truck, pirate ship, rollercoaster, tank, titanic, train
+
+====================================
+🌀 HIDDEN CREATURES & MONSTERS
+====================================
+alien, anglerfish, barracuda, bear, brainrot, cheetah, clown, cow, cowboy, crocodile, dog, elephant, goat, goblin, goblin shark, gorilla, grim reaper, hammerhead, hermit crab, hippo, kangaroo, lion, mummy, octopus, piranha, polar bear, police, poop, puffin, rhino, rift beast, shrimp, skeleton, skinwalker, snail, swordfish, thresher shark, tiger, toon titan, unicorn, vampire, werewolf, wolf, yeti
+
+====================================
+🦸 HIDDEN ANIME & SUPERHERO WORDS (NOT in the Word Book)
+====================================
 GOKU: goku, son goku, goku black, ssj, ssj2, ssj3, ssj4, super saiyan, super saiyan blue, super saiyan god, ultra instinct, mastered ultra instinct, kaioken, kamehameha, spirit bomb, final flash, galick gun, instant transmission, vegeta, gohan, broly, goten, trunks, gogeta, vegito, drip goku
 
 GOJO: gojo, satoru gojo, six eyes, limitless, the honored one, gojo sensei, goku and gojo
@@ -71,7 +91,9 @@ IMU: imu, imu sama, lord imu, saint imu
 
 TODO: todo, aoi todo, boogie woogie
 
+====================================
 🔮 SECRET COMMANDS
+====================================
 /chaos - 3 big attacks at once
 /god - Team invincibility
 /admin - Control match for 15s
@@ -80,17 +102,12 @@ TODO: todo, aoi todo, boogie woogie
 /sneak - Hides your attack
 /reverse - Bounces attack back
 
-🐾 TAME WORDS (Animals, Food, Objects)
-alarm clock, ants, banana peel, basketball, bats, beaver, boomerang, bumper car, cactus, cake, cat, chameleon, chicken, crab, cuckoo clock, dice, donut, fan, fog, frog, goose, gumball machine, hot air balloon, hot dog, ice cream, ice cream truck, jack in the box, jellyfish, jump rope, llama, mole, monkey, mouse, music box, noob, ostrich, owl, pelican, penguin, pig, pizza, pool, popcorn, porcupine, pufferfish, puppet, rabbit, raccoon, rainbow, rubber duck, seal, six seven, skunk, slime, slinky, sloth, snow globe, snowman, soccer ball, spinning top, sprinkler, tacos, teapot, teeth, toaster, toilet, turkey, turtle, typewriter, vending machine, walrus, watermelon, yoyo, hypergamy
-
-🌪️ WEATHER, SEA, SPACE, VEHICLES
-acid rain, blizzard, hail, lightning, rainbow, snowball, snowman, tornado, anglerfish, barracuda, beluga, dolphin, humpback, narwhal, octopus, piranha, sea serpent, sharknado, shrimp, swordfish, whale shark, alien, black hole, meteor, solar flare, supernova, ufo, airplane, boat, ferris wheel, monster truck, pirate ship, rollercoaster, tank, titanic, train
-
-🌀 HIDDEN CREATURES & MONSTERS
-alien, anglerfish, barracuda, bear, brainrot, cheetah, clown, cow, cowboy, crocodile, dog, elephant, goat, goblin, goblin shark, gorilla, grim reaper, hammerhead, hermit crab, hippo, kangaroo, lion, mummy, octopus, piranha, polar bear, police, poop, puffin, rhino, rift beast, shrimp, skeleton, skinwalker, snail, swordfish, thresher shark, tiger, toon titan, unicorn, vampire, werewolf, wolf, yeti
-
-🏆 100-DAMAGE INSTA-KILLS (From Code)
+====================================
+🏆 THE 100-DAMAGE INSTA-KILLS (From Code)
+====================================
 nuke, supernova, black hole, orbital cannon, serious punch, world cutting slash, thanos snap, kamehameha, rasenshuriken, getsuga tensho, bankai, gear 5, sun god nika, berserker armor
 
-🛡️ PROVEN COUNTERS
+====================================
+🛡️ THE PROVEN COUNTERS
+====================================
 god mode (invincibility), mirror (bounces back), armor (50% dmg reduction, survives nuke), six eyes / limitless (invincibility), susanoo (giant shield), haki (dmg reduction), adamantium (tank hits), bunker (blocks nuke), heater (blocks ice), life jacket (blocks water), shark cage (blocks sea monsters), reflect (blocks lasers), blindfold (blocks hypnosis)
